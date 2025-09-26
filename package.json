@@ -1,0 +1,22 @@
+{
+  "name": "rivo-tabs",
+  "version": "1.0.0",
+  "description": "Rivo Tabs \u2014 sophisticated proxy + frontend with glassmorphism UI",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-fetch": "^3.3.2",
+    "helmet": "^6.0.1",
+    "cors": "^2.8.5",
+    "express-rate-limit": "^6.8.0",
+    "node-cache": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}

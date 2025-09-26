@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Rivo Tabs — Proxy</title>
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1 class="brand">Rivo Tabs</h1>
+      <p class="tag">A sleek, safe proxy — same rounded design you wanted.</p>
+    </header>
+
+    <section class="panel">
+      <label class="label">Paste a URL</label>
+      <div class="input-row">
+        <input id="urlInput" class="url-input" placeholder="https://example.com/path" />
+        <button id="directBtn" class="btn">Direct</button>
+        <button id="proxyBtn" class="btn primary">Proxy</button>
+      </div>
+      <p class="hint">Use "Direct" to open in a new tab (if allowed). "Proxy" fetches via the server.</p>
+    </section>
+
+    <section class="output panel" id="outputSection" hidden>
+      <div class="output-header">
+        <span>Response</span>
+        <button id="closeOut" class="small">Close</button>
+      </div>
+      <pre id="output" class="output-pre"></pre>
+    </section>
+
+    <footer>
+      <small>Built with ❤️ — Rivo Tabs</small>
+    </footer>
+  </main>
+
+<script src="/script.js"></script>
+</body>
+</html>
